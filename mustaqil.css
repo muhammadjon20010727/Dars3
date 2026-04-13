@@ -1,0 +1,13 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: content-box;
+}
+
+.container{
+    display: inline-block;
+    border: 40px solid;
+    margin: 20px 40px;
+    width: 200px;
+    height: 200px;
+}

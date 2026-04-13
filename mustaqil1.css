@@ -1,0 +1,29 @@
+*{
+    margin: 0;
+    padding: o;
+    box-sizing: border-box;
+}
+
+.box{
+    width: 100px;
+    height: 100px;
+    background: black;
+    position: absolute;
+    animation: rotatebox 5s infinite;
+}
+
+@keyframes rotatebox{
+0%{
+    transform: translateX(0) translateY(0) ;
+}    
+25%{
+    transform: translateX(95vw) translateY(0) ;
+}
+50%{
+    transform: translateX(95vw) translateY(85vh)  ;
+}
+75%{
+    transform: translateX(0vw) translateY(85vh);
+}
+}
+
